@@ -1,0 +1,57 @@
+body {
+  margin: 0;
+  /*C:\Users\lalomix\Documents\clases 08-12-25\2 año\semestre 1\plataforma web\trabajo paginas web s2*/
+  background: url('imagendeltrabajo.jpg') center/cover no-repeat fixed;
+  font-family: Arial, sans-serif;
+}
+
+.contenedor-formulario {
+  background: rgba(25, 25, 40, 0.7);
+  backdrop-filter: blur(18px);
+  border: 1px solid rgba(80, 80, 200, 0.2);
+  border-radius: 16px;
+  padding: 40px;
+  max-width: 400px;
+  margin: 100px auto;
+  color: #d0d0ff;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.5);
+  animation: float 6s ease-in-out infinite;
+}
+
+@keyframes float {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-8px); }
+}
+
+h2 { text-align: center; margin-bottom: 30px; color: #e0e0ff; }
+
+label { display: block; margin: 15px 0 6px; color: #b0b0ff; }
+
+input {
+  background: rgba(35, 35, 60, 0.5);
+  border: none;
+  border-bottom: 2px solid #6a8aff;
+  color: #e0e0ff;
+  width: 100%;
+  padding: 10px;
+  box-sizing: border-box; /* <- Esto evita que el input se desborde */
+  transition: border-bottom 0.3s;
+}
+
+input:focus { border-bottom-color: #7a6cff; outline: none; }
+
+button {
+  background: linear-gradient(135deg, #5a6aff, #3a5aff);
+  border: none;
+  color: white;
+  padding: 12px;
+  width: 100%;
+  border-radius: 8px;
+  margin-top: 20px;
+  cursor: pointer;
+  transition: all 0.3s;
+}
+
+button:hover { background: linear-gradient(135deg, #6a7aff, #4a6aff); }
+
+#status { text-align: center; margin-top: 20px; color: #a0a0ff; opacity: 0; transition: opacity 0.5s; }
